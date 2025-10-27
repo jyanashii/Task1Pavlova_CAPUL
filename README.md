@@ -1,6 +1,7 @@
 # pavlova_capul
 
-A new Flutter project.
+CAPUL, JOMEAN ANGELA B.
+CCE106L(2829)
 
 ## Getting Started
 
